@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Profile - Jorge Simon</title>
+  <link rel="stylesheet" href="CSS/portfolio.css">
+  
+</head>
+<body>
+
+  <div class="nav-bar">
+    <nav >
+        <div class="lets-connect">
+    <!-- Lets Connect -->
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <form action="https://us-central1-nucamp-production.cloudfunctions.net/post/formdata" method="post">
+        <div class="field">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="field">
+          <label for="comment">Comment:</label><br>
+          <textarea id="comment" name="comment" rows="5" cols="40" required></textarea>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </section>
+    </div>
+    </nav>
+  </div>  
+  
+
+  <main>
+   
+    <div class="about-me">
+        <!-- About Me -->
+        <h1>Hello, My name is Jorge</h1>
+        <section aria-labelledby="about-heading">
+          <img src="images/Profile.jpeg" height="300" />
+           <h2 id="about-heading">About Me</h2>
+          <p>
+            I design and deploy restaurant technology that works in the real world: POS, loyalty, reservations, KDS, and inventory integrations. I translate operational needs into clear flows, APIs, and documentation, then deliver solutions with cross-functional teams.
+            I’m currently leveling up full-stack skills (React/Node + mobile) and building Social Sync to help small businesses succeed online.
+            Outside of work, you’ll usually find me outdoors—mountain biking, skiing, climbing, or capturing photos out in the wild.
+          </p>
+        </section>
+      </div>
+
+
+  </main>
+
+  <footer>
+    <hr />
+    <p>&copy; 2025 Jorge Simon</p>
+  </footer>
+</body>
+</html>
